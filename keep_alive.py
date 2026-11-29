@@ -1,4 +1,4 @@
-# keep_alive.py -- commit v1
+# keep_alive.py -- commit v2
 import requests
 import logging
 import os
